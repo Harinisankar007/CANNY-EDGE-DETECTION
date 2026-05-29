@@ -9,7 +9,7 @@ To detect the edges of an image using Canny Edge Detection technique with Python
 - Anaconda – Python 3.7
 - OpenCV
 - Matplotlib
-- 
+
 ## Algorithm
 Step 1: Load the necessary packages.
 
